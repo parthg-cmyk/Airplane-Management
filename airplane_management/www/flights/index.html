@@ -1,0 +1,44 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+
+<h2>Available Flights</h2>
+
+{% for flight in flights %}
+
+<div style="border:1px solid #ddd;padding:20px;margin:20px;border-radius:10px">
+
+    <h3>
+        {{ flight.source_airport_code }} → {{ flight.destination_airport_code }}
+    </h3>
+
+    <p>
+        <b>Airline:</b>
+        {{ frappe.db.get_value("Airplane", flight.airplane, "airline") }}
+    </p>
+
+    <p>
+        <b>Date:</b>
+        {{ frappe.utils.format_date(flight.date_of_departure, "d MMMM, YYYY") }}
+    </p>
+
+    <p>
+        <b>Departure Time:</b> {{ flight.time_of_departure }}
+    </p>
+
+    <p>
+        <b>Duration:</b>
+        {{ frappe.utils.format_duration(flight.duration) }}
+    </p>
+
+    <a href="/flights/flight?name={{ flight.name }}" class="btn btn-primary">
+        View Flight
+    </a>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}
+
+

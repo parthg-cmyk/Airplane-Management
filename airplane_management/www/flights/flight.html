@@ -1,0 +1,31 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+
+<h1>{{ flight.source_airport_code }} → {{ flight.destination_airport_code }}</h1>
+
+<p>
+<b>Airline:</b>
+{{ frappe.db.get_value("Airplane", flight.airplane, "airline") }}
+</p>
+
+<p>
+<b>Date:</b>
+{{ frappe.utils.format_date(flight.date_of_departure, "d MMMM, YYYY") }}
+</p>
+
+<p>
+<b>Departure Time:</b> {{ flight.time_of_departure }}
+</p>
+
+<p>
+<b>Duration:</b>
+{{ frappe.utils.format_duration(flight.duration) }}
+</p>
+
+<a href="/flight-booking-web-form/new?flight={{ flight.name }}&price=5000"
+   class="btn btn-primary">
+   Book Flight
+</a>
+
+{% endblock %}

@@ -1,0 +1,12 @@
+.demo-class{
+    background-color: aquamarine;
+    padding: 3%;
+    display: flex;
+    justify-content: center;
+}
+.demo-data{
+    background-color: aqua;
+    padding: 3%;
+    display: flex;
+    justify-content: center;
+}

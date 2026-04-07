@@ -29,7 +29,7 @@ app_license = "mit"
 # app_include_js = "/assets/airplane_management/js/airplane_management.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/airplane_management/css/airplane_management.css"
+# web_include_css = "my-bench/apps/airplane_management/airplane_management/public/css/picnic.css"
 # web_include_js = "/assets/airplane_management/js/airplane_management.js"
 
 # include custom scss in every website theme (without file extension ".scss")
@@ -43,6 +43,9 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
+doctype_js = {
+    "Airplane Ticket": "public/js/airplane_ticket.js"
+}
 # doctype_js = {"doctype" : "public/js/doctype.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}

@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-04-07 11:48:12.218234",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-04-07 11:48:12.218234",
+ "modified_by": "Administrator",
+ "module": "Airplane Management",
+ "name": "demo-page",
+ "owner": "Administrator",
+ "page_name": "demo-page",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Demo Page"
+}

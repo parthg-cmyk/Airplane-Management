@@ -1,0 +1,31 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "System Notification",
+ "condition": "doc.status == \"Scheduled\"",
+ "creation": "2026-04-06 13:19:26.547310",
+ "date_changed": "date_of_departure",
+ "days_in_advance": 1,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Airplane Flight",
+ "enabled": 1,
+ "event": "Days Before",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "Flight {{ doc.name }} will depart in 24 hours.\n\nRoute: {{ doc.source_airport_code }} \u2192 {{ doc.destination_airport_code }}\n\nDeparture Date:\n{{ frappe.utils.format_date(doc.date_of_departure) }}",
+ "message_type": "HTML",
+ "modified": "2026-04-06 13:19:26.547310",
+ "modified_by": "Administrator",
+ "module": "Airplane Management",
+ "name": "Flight Departure Notification",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "System Manager"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "Departs on 24 Hours!"
+}
